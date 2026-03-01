@@ -40,14 +40,32 @@ class Tarefa{
         const data = document.createElement("small");
         data.textContent = this.dataCriacao.toLocaleString();
 
-        const botaoExcluir = document.createElement("button");
+    const botaoExcluir = document.createElement("button");
         botaoExcluir.textContent = "Excluir";
         botaoExcluir.addEventListener("click", () => {
-            const confirmar = confirm("Tem certeza que deseja excluir essa tarefa?");
-            if (confirmar) {
-                div.remove();
-            }
-        })
+
+        const botaoConfirmar = document.createElement("button");
+        botaoConfirmar.textContent = "Confirmar";
+
+        const botaoCancelar = document.createElement("button");
+        botaoCancelar.textContent = "Cancelar";
+
+        div.appendChild(botaoConfirmar);
+        div.appendChild(botaoCancelar);
+
+        botaoExcluir.disabled = true;
+
+        botaoConfirmar.addEventListener("click", () => {
+        div.remove();
+    });
+
+    botaoCancelar.addEventListener("click", () => {
+        botaoConfirmar.remove();
+        botaoCancelar.remove();
+        botaoExcluir.disabled = false;
+    });
+
+});
 
         div.appendChild(h3);
         div.appendChild(p);
@@ -73,6 +91,7 @@ botaoAdicionar.addEventListener("click", () => {
     }
 
     const tarefa = new Tarefa(titulo, descricao);
+
     Tarefa.listaTarefas.appendChild(tarefa.renderizar());
 
     campoTitulo.value = "";
