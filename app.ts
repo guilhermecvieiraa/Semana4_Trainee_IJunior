@@ -40,15 +40,18 @@ class Tarefa{
         const data = document.createElement("small");
         data.textContent = this.dataCriacao.toLocaleString();
 
-    const botaoExcluir = document.createElement("button");
+        const botaoExcluir = document.createElement("button");
         botaoExcluir.textContent = "Excluir";
+        botaoExcluir.classList.add("botao-excluir");
         botaoExcluir.addEventListener("click", () => {
 
         const botaoConfirmar = document.createElement("button");
         botaoConfirmar.textContent = "Confirmar";
+        botaoConfirmar.classList.add("botao-confirmar");
 
         const botaoCancelar = document.createElement("button");
         botaoCancelar.textContent = "Cancelar";
+        botaoCancelar.classList.add("botao-cancelar");
 
         div.appendChild(botaoConfirmar);
         div.appendChild(botaoCancelar);

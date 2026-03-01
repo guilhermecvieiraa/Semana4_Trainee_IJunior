@@ -54,9 +54,28 @@ button {
      margin: 20px auto;
 }
 
-button:hover {
-    background-color: #35b842;
+.botao-adicionar{
+    background: blue;
+    color: white;
+}
 
+.botao-adicionar:hover{
+    background-color: rgb(37, 196, 16);
+}
+
+.botao-excluir{
+    background: red;
+    color: white;
+}
+
+.botao-confirmar{
+    background: red;
+    color: white;
+}
+
+.botao-cancelar{
+    background: blue;
+    color: white;
 }
 
 .tarefa {
@@ -74,13 +93,4 @@ button:hover {
 .tarefa.concluida p {
     text-decoration: line-through;
     color: gray;
-}
-
-.tarefa button {
-    margin-top: 10px;
-    background-color: red;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
 }
