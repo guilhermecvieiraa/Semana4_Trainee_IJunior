@@ -25,7 +25,7 @@ var Tarefa = /** @class */ (function () {
             }
         });
         var data = document.createElement("small");
-        data.textContent = this.dataCriacao.toLocaleString();
+        data.textContent = this.dataCriacao.toLocaleString('pt-BR');
         var botaoExcluir = document.createElement("button");
         botaoExcluir.textContent = "Excluir";
         botaoExcluir.classList.add("botao-excluir");
@@ -64,10 +64,6 @@ var botaoAdicionar = document.getElementById("Botao-Adicionar");
 botaoAdicionar.addEventListener("click", function () {
     var titulo = campoTitulo.value.trim();
     var descricao = campoDescricao.value.trim();
-    if (!titulo) {
-        alert("Digite um título!");
-        return;
-    }
     var tarefa = new Tarefa(titulo, descricao);
     Tarefa.listaTarefas.appendChild(tarefa.renderizar());
     campoTitulo.value = "";

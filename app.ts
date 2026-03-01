@@ -38,7 +38,7 @@ class Tarefa{
         });
 
         const data = document.createElement("small");
-        data.textContent = this.dataCriacao.toLocaleString();
+        data.textContent = this.dataCriacao.toLocaleString('pt-BR');
 
         const botaoExcluir = document.createElement("button");
         botaoExcluir.textContent = "Excluir";
@@ -87,11 +87,6 @@ const botaoAdicionar = document.getElementById("Botao-Adicionar") as HTMLButtonE
 botaoAdicionar.addEventListener("click", () => {
     const titulo = campoTitulo.value.trim();
     const descricao = campoDescricao.value.trim();
-
-    if (!titulo) {
-        alert("Digite um título!");
-        return;
-    }
 
     const tarefa = new Tarefa(titulo, descricao);
 
