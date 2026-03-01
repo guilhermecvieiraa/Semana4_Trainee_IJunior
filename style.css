@@ -1,36 +1,32 @@
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Corpo da página */
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f6f9;
     padding: 40px;
 }
 
-/* Título principal */
 h1 {
     text-align: center;
     margin-bottom: 40px;
     color: #333;
 }
 
-/* Container dos campos */
-#titulo {
+.titulo {
     width: 300px;
     margin-bottom: 20px;
 }
-#descricao {
+
+.descricao {
     width: 400px;
     margin-bottom: 20px;
     height: 80px;
 }
 
-/* Inputs */
 input {
     width: 100%;
     padding: 10px;
@@ -40,17 +36,15 @@ input {
     transition: 0.3s;
 }
 
-/* Efeito foco */
 input:focus {
     outline: none;
     border-color: #4a90e2;
     box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
 }
 
-/* Botão */
 button {
     padding: 10px 20px;
-    background-color: #4a90e2;
+    background-color: #4a61e2;
     color: white;
     border: none;
     border-radius: 6px;
@@ -60,8 +54,33 @@ button {
      margin: 20px auto;
 }
 
-/* Hover botão */
 button:hover {
-    background-color: #357ab8;
+    background-color: #35b842;
 
+}
+
+.tarefa {
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.tarefa.concluida h3,
+.tarefa.concluida p {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.tarefa button {
+    margin-top: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
